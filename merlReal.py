@@ -2,7 +2,7 @@ import os, sys, google, colorama
 import google.generativeai as genai
 import random
 
-genai.configure(api_key="AIzaSyBosL_L7D56U5kOoNuG0yc7gZmTlzGf9t4")
+genai.configure(api_key="use your own key")
 
 model = genai.GenerativeModel('gemini-2.5-flash')
 custom_instructions = """
